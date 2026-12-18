@@ -5,7 +5,9 @@
 body{font-family:'Noto Sans KR','Outfit',system-ui,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
 button{font-family:inherit;color:inherit}
 [hidden]{display:none!important}
-.w{max-width:720px;margin:0 auto;padding:32px 22px 96px}
+.w{max-width:1004px;margin:0 auto;padding:32px 22px 96px}
+/* 넓은 화면에서 13px 안내 글이 한 줄에 너무 길어지지 않게(약 75자), 끝 줄에 낱말 하나만 남지 않게. 핸드폰 화면은 그대로 */
+@media (min-width:641px){.sec-desc,.chn>span:last-child{max-width:56em;text-wrap:pretty;word-break:keep-all}}
 .hd{display:flex;align-items:center;gap:11px;padding-bottom:8px}
 .hd img{width:34px;height:34px;object-fit:contain}
 .hd span{font-family:'Outfit',sans-serif;font-size:14px;font-weight:600;letter-spacing:.4px;color:var(--mute)}
